@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Elegant cafe serving premium coffee, artisanal pastries, and a cozy atmosphere. Book your table today.">
+    <title>Elegant Brew Cafe - Premium Coffee & Pastries</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#"><i class="fas fa-coffee"></i> Elegant Brew Cafe</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://via.placeholder.com/1920x600?text=Premium+Coffee" class="d-block w-100"
+                        alt="Coffee">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1>Indulge in Premium Brews</h1>
+                        <p>Freshly roasted coffee and artisanal delights.</p>
+                        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://via.placeholder.com/1920x600?text=Cozy+Atmosphere" class="d-block w-100"
+                        alt="Cafe Interior">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1>Your Cozy Retreat</h1>
+                        <p>Relax in our elegant space.</p>
+                        <a href="#reservations" class="btn btn-secondary">Reserve a Table</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Menu</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Coffees</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between">Espresso <span>$3.50</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Latte <span>$4.50</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Cappuccino <span>$4.00</span></li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3>Pastry</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between">Croissant <span>$3.00</span></li>
+                        <li class="list-group-item d-flex justify-content-between">Chocolate Cake <span>$5.00</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">Muffin <span>$2.50</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">About Elegant Brew Cafe</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <p>Founded in 2018, Elegant Brew Cafe is dedicated to serving exceptional coffee sourced from
+                        sustainable farms. Our baristas craft each drink with precision, and our pastries are baked
+                        fresh daily.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4>Meet Our Team</h4>
+                    <p>Passionate professionals committed to your experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Gallery</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3"><img src="./images/3.jpg" class="img-fluid" alt="Cafe"></div>
+                <div class="col-md-4 mb-3"><img src="./images/3.jpg" class="img-fluid" alt="Cafe"></div>
+                <div class="col-md-4 mb-3"><img src="./images/3.jpg" class="img-fluid" alt="Cafe"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">What Our Customers Say</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <blockquote class="blockquote">"Best coffee in town!" - Jane D.</blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">"Cozy and delicious." - Mark S.</blockquote>
+                </div>
+                <div class="col-md-4">
+                    <blockquote class="blockquote">"Highly recommend!" - Lisa T.</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact & Reservations</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Reserve a Table</h4>
+                    <form id="reservationForm">
+                        <div class="mb-3">
+                            <label for="resName" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="resName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="resDate" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="resDate" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="resTime" class="form-label">Time</label>
+                            <input type="time" class="form-control" id="resTime" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="resDish" class="form-label">Select Dish</label>
+                            <select class="form-control" id="resDish" required>
+                                <option value="">-- Choose a Dish --</option>
+                                <option>Espresso</option>
+                                <option>Latte</option>
+                                <option>Cappuccino</option>
+                                <option>Croissant</option>
+                                <option>Chocolate Cake</option>
+                                <option>Muffin</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Reserve</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h4>Get in Touch</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> A/7-8 bharucha nagar hanuman tekri rander surat</p>
+                    <p><i class="fas fa-phone"></i> (91) 8780988234</p>
+                    <p><i class="fas fa-envelope"></i>manthanranderi4@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p>&copy; 2023 Elegant Brew Cafe. All rights reserved.</p>
+            <div>
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
